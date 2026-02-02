@@ -9,9 +9,47 @@ import java.util.Scanner;
 public class ProductArray {
 
 	public static void main(String[] args) {
-		Scanner sc =
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Enter size of array: ");
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		int res[]=new int[n];
+		
+		int totalProduct=1;
+		
+		System.out.println("Enter array Element: ");
+		
+		for(int i=0;i<arr.length;i++) {
+			arr[i]=sc.nextInt();
+			
+				totalProduct*=arr[i];
+				
+			}
+		
+		System.out.println("Product of all Element: "+totalProduct);
+		
+			
+		for(int i=0;i<arr.length;i++) {
+			
+			res[i]= totalProduct/arr[i];
+			}
+			
+		
+		System.out.println("Product array: ");
+		for(int i=0;i<n;i++) {
+			System.out.print(res[i]+" ");
+			
+		}
+		
+				
 		
 
 	}
 
-}
+
+
+		
+
+	}
+
